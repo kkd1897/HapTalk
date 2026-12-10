@@ -1,0 +1,33 @@
+# Secrets & Environment
+.env
+*.env.local
+*firebase-adminsdk*.json
+firebase-service-account.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Audio & temp study artifacts
+input.wav
+*.wav
+*.log
+backup/
+
+# Large local VibViz dataset files (see data/README.md)
+data/VibViz_files.json
+data/VibLib-VibViz.json
+data/VibLib-VibViz-processed.json
+data/VibViz_tags.json
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

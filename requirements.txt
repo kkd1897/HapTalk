@@ -1,0 +1,27 @@
+# Core Streamlit UI, LLM Orchestration & DSP
+streamlit>=1.45.0
+python-dotenv>=1.1.0
+openai>=1.84.0
+langchain-core>=0.3.60
+langchain-openai>=0.3.19
+pydantic>=2.11.0
+numpy>=2.0.0
+scipy>=1.14.0
+pandas>=2.2.0
+matplotlib>=3.9.0
+pillow>=11.0.0
+requests>=2.32.0
+tiktoken>=0.9.0
+
+# Optional Hardware Playback (Windows + NI-DAQmx Driver)
+# nidaqmx>=1.1.0
+
+# Optional Local Voice Recognition (Whisper STT + Audio Recording)
+# openai-whisper
+# torch
+# sounddevice
+# pydub
+# simpleaudio
+
+# Optional Study Telemetry Logging (set CH_DISABLE_FIREBASE=false)
+# firebase-admin
