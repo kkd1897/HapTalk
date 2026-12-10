@@ -1,7 +1,7 @@
 # HapTalk
 
 **A Screen-Reader-Accessible Conversational Vibrotactile Pattern Editor for Blind and Low-Vision (BLV) Users**  
-*Exploratory Research Prototype (Paused) · Joint Collaboration between [HAMLab (GIST)](http://ham.gist.ac.kr/) & [TEAL (ASU)](https://hastiseifi.com/)*
+*Exploratory Research Prototype · Joint Collaboration between [HAMLab (GIST)](http://ham.gist.ac.kr/) & [TEAL (ASU)](https://hastiseifi.com/)*
 
 **Contributors:** Gyeongdeok Kim, Kevin John, Chungman Lim, Prof. Hasti Seifi, Prof. Gunhyuk Park
 
@@ -117,4 +117,4 @@ HapTalk/
 
 ## Status & Acknowledgments
 
-This repository archives an **exploratory, currently paused research prototype** jointly developed by **HAMLab (Gwangju Institute of Science and Technology)** and **TEAL (Arizona State University)**, extending **ChatHAP** and **HapticGen** for accessible non-visual vibrotactile authoring. No participant study recordings or personally identifiable information are included in this repository.
+This repository archives an **exploratory research prototype** jointly developed by **HAMLab (Gwangju Institute of Science and Technology)** and **TEAL (Arizona State University)**, extending **ChatHAP** and **HapticGen** for accessible non-visual vibrotactile authoring. No participant study recordings or personally identifiable information are included in this repository.
