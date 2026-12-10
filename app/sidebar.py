@@ -31,6 +31,6 @@ def sidebar():
         st.markdown("# About")
         st.markdown("HapTALK is an exploratory conversational vibrotactile pattern editor for blind and low-vision users.")
         st.markdown(
-            "Joint research prototype by [HAMLab (GIST)](http://ham.gist.ac.kr/) and [TEAL (ASU)](https://hastiseifi.com/)."
+            "Joint research prototype by [HAMLab (GIST)](http://ham.gist.ac.kr/) and [Arizona State University](https://hastiseifi.com/)."
         )
         st.markdown("---")
